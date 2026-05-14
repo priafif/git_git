@@ -8,25 +8,50 @@
 </head>
 <body>
     <header>
-        <h1>Hello World</h1>
-        <h2>Welcome to my website</h2>
+        <div class="header-inner">
+            <div class="brand">
+                <h1>My Most Cleanest Website</h1>
+                <p>Welcome to my website</p>
+            </div>
+            <nav class="site-nav" aria-label="Primary navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <section>
-            <p>This is a sample paragraph to demonstrate HTML structure.</p>
-        </section>
-
-        <section>
-            <h2>Features</h2>
+    <main class="page-layout">
+        <aside class="sidebar">
+            <h2>Contact Info</h2>
+            <p><strong>Phone:</strong> (123) 456-7890</p>
+            <p><strong>Email:</strong> hello@example.com</p>
+            <p><strong>Address:</strong> 123 Main St, City</p>
+            <h3>Working Hours</h3>
+            <p>Mon – Fri: 9am – 5pm</p>
+            <h3>Quick Links</h3>
             <ul>
-                <li>Feature 1</li>
-                <li>Feature 2</li>
-                <li>Feature 3</li>
-                <li>Feature 4</li>
-                <li>Feature 5</li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
             </ul>
-        </section>
+        </aside>
+
+        <div class="content">
+            <section>
+                <p>This is a sample paragraph to demonstrate HTML structure.</p>
+            </section>
+
+            <section>
+                <h2>Features</h2>
+                <ul>
+                    <li>Feature 1</li>
+                    <li>Feature 2</li>
+                    <li>Feature 3</li>
+                    <li>Feature 4</li>
+                    <li>Feature 5</li>
+                </ul>
+            </section>
 
         <section>
             <h2>Another Section</h2>
@@ -56,7 +81,7 @@
                 <li>another-projects.com</li>
             </ol>
         </section>
-
+        </div>
     </main>
 
     <footer>
