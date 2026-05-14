@@ -3,7 +3,7 @@ body {
     font-size: 16px;
     line-height: 1.6;
     color: #333;
-    background-color: #f4f4f4;
+    background-color: #06393b;
     margin: 0;
     padding: 0;
 }
@@ -32,7 +32,7 @@ main {
 }
 
 section {
-    background-color: white;
+    background-color: rgb(124, 207, 202);
     margin-bottom: 2rem;
     padding: 1.5rem;
     border-radius: 8px;
