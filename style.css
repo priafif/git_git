@@ -1,0 +1,18 @@
+body * {
+    font-family: 'Times New Roman', serif;
+    font-size: 15pt;
+    color: black;
+}
+
+h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 36px;
+    color: blue;
+}
+
+h2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 28px;
+    color: darkblue;
+}
+
